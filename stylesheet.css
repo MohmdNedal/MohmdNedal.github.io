@@ -307,7 +307,9 @@ h1 { font-size: clamp(2.3rem, 5vw, 3.8rem); letter-spacing: -0.03em; }
 
 .projects-grid, .capabilities-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 
-.study-grid, .about-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.study-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+.about-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 
 .project-card, .capability-card, .proof-card { padding: 24px; }
 
@@ -371,6 +373,12 @@ h1 { font-size: clamp(2.3rem, 5vw, 3.8rem); letter-spacing: -0.03em; }
 .footer-links a { display: inline-block; padding: 7px 0; text-decoration: underline; text-underline-offset: 4px; }
 
 .footer-links a:hover { color: var(--accent-text); }
+
+.footer-links a.button { margin-top: 8px; color: var(--on-accent); text-decoration: none; }
+
+.contact-line { display: flex; flex-wrap: wrap; gap: 4px 20px; margin-top: 12px; }
+
+.contact-line a { display: inline-block; padding: 6px 0; text-decoration: underline; text-underline-offset: 4px; }
 
 @media (max-width: 980px) {
   .hero-grid, .projects-grid, .study-grid, .about-grid, .stats-band { grid-template-columns: 1fr; }
