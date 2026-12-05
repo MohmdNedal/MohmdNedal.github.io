@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mohmdnedal.github.io/sitemap.xml

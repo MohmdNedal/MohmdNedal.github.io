@@ -1,272 +1,372 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mohammad Saeed | Data Analyst Portfolio</title>
+  <title>Mohammad Saeed | Data Analyst (Data and AI)</title>
+  <meta name="description" content="Mohammad Saeed, data analyst in Amman. SQL, Python and Power BI for KPI reporting and data quality, plus pipelines, alerts, reconciliation reports and internal apps.">
+  <meta name="author" content="Mohammad Saeed">
+  <meta name="theme-color" content="#0a171c">
+  <link rel="canonical" href="https://mohmdnedal.github.io/">
+
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://mohmdnedal.github.io/">
+  <meta property="og:title" content="Mohammad Saeed | Data Analyst (Data and AI)">
+  <meta property="og:description" content="KPI reporting, data quality, pipelines and AI tools. Experience in SaaS revenue analytics and real estate operations.">
+  <meta property="og:image" content="https://mohmdnedal.github.io/assets/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Mohammad Saeed, Data Analyst (Data and AI)">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <meta
-    name="description"
-    content="Portfolio of Mohammad Saeed, a data analyst focused on product analytics, dashboards, machine learning, and business insight generation."
-  >
   <link rel="stylesheet" href="stylesheet.css">
-  <link rel="icon" type="image/png" href="assets/cropped_circle_image.png">
+  <script>
+    try {
+      if (localStorage.getItem("mohammad-portfolio-theme") === "light") {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+    } catch (e) {}
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Mohammad Saeed",
+    "jobTitle": "Data Analyst",
+    "url": "https://mohmdnedal.github.io/",
+    "worksFor": { "@type": "Organization", "name": "NAMAA, an Atoms company" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "University of Jordan" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Amman", "addressCountry": "JO" },
+    "sameAs": ["https://www.linkedin.com/in/mohammed-said812/", "https://github.com/MohmdNedal"]
+  }
+  </script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <div class="page-shell">
     <header class="hero">
       <nav class="topbar" aria-label="Primary">
-        <div class="brand">
-          <span class="brand-text">MOHAMMAD :: PORTFOLIO</span>
-        </div>
+        <span class="brand-text">MOHAMMAD :: PORTFOLIO</span>
         <div class="topbar-links">
+          <a href="#projects">Projects</a>
           <a href="#experience">Experience</a>
           <a href="#capabilities">Skills</a>
-          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
         </div>
-        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="false">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light mode">
           <span class="theme-toggle-icon" aria-hidden="true">☼</span>
-          <span class="theme-toggle-label">Light Mode</span>
+          <span class="theme-toggle-label">Light</span>
         </button>
       </nav>
 
       <div class="hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow">Data Analyst x AI x Product Analyst</p>
+          <p class="eyebrow">Data Analyst · Data and AI</p>
           <h1>Mohammad Saeed</h1>
           <p class="hero-text">
-            I turn raw data into product, growth, and business insights that teams can actually use.
-            My focus is analytics systems, dashboards, user behavior analysis, retention, churn,
-            and helping startups make clearer decisions with data.
+            Data analyst with a Data Science degree from the University of Jordan (2026) and about
+            2 years of work in SaaS revenue analytics and real estate operations.
           </p>
           <p class="hero-text hero-text-secondary">
-            I’m a data scientist graduated from the University of Jordan, with hands-on experience
-            across data analytics, AI, product growth insights, multi-source reporting, and KPI tracking.
+            I use SQL, Python and Power BI for KPI reporting, cohort and funnel analysis and data quality,
+            and I build the tools around the data: pipelines, alerts, reconciliation reports and internal web apps.
           </p>
 
           <div class="hero-actions">
-            <a class="button button-primary" href="mailto:mohmdnedal003@gmail.com">Open Channel</a>
-            <a class="button button-secondary" href="https://github.com/MohmdNedal" target="_blank" rel="noreferrer">View GitHub</a>
+            <a class="button button-primary" href="mailto:mohmdnedal003@gmail.com">Email me</a>
+            <!-- CV link stays hidden until the PDF is approved and copied to assets/ -->
+            <a class="button button-secondary" data-cv-link hidden href="assets/Mohammad-Saeed-CV.pdf" download>Download CV (PDF)</a>
+            <a class="button button-secondary" href="https://www.linkedin.com/in/mohammed-said812/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a class="button button-secondary" href="https://github.com/MohmdNedal" target="_blank" rel="noopener noreferrer">GitHub</a>
           </div>
 
-          <ul class="link-grid" aria-label="External links">
-            <li><a href="mailto:mohmdnedal003@gmail.com">Email</a></li>
-            <li><a href="https://www.linkedin.com/in/mohammed-said812/" target="_blank" rel="noreferrer">LinkedIn</a></li>
-            <li><a href="https://github.com/MohmdNedal" target="_blank" rel="noreferrer">GitHub</a></li>
-            <li><a href="#projects">Featured Work</a></li>
-          </ul>
-
           <ul class="quick-facts" aria-label="Key strengths">
-            <li>SQL, Python, Power BI, dashboard systems</li>
-            <li>Growth metrics, retention, cohort and funnel analysis</li>
-            <li>Applied ML with strong business context</li>
+            <li>SQL, Python, Power BI and DAX, BigQuery, Excel</li>
+            <li>KPI definition, cohort, funnel, retention and variance analysis</li>
+            <li>Data pipelines, automated checks and AI agents with human approval</li>
           </ul>
         </div>
 
         <aside class="hero-panel" aria-label="Profile summary">
           <div class="portrait-card">
-            <div class="portrait-glow"></div>
-            <img
-              class="portrait-image"
-              src="assets/97476_image_edits.png"
-              alt="Portrait of Mohammad Saeed"
-            >
+            <img class="portrait-image" src="assets/97476_image_edits.png" alt="Portrait of Mohammad Saeed" width="1024" height="1024" fetchpriority="high">
             <div class="portrait-copy">
-              <p class="portrait-label">Based in Jordan</p>
-              <h2>Analytics-first, business-minded, and focused on decision-ready reporting.</h2>
-              <p>
-                Building dashboards, product analytics views, and KPI systems that make data easier to trust and easier to use.
-              </p>
-            </div>
-            <div class="portrait-mini-stats" aria-label="Quick metrics">
-              <span>Product Analytics</span>
-              <span>Executive Dashboards</span>
-              <span>ML Projects</span>
-              <span>Business Insights</span>
+              <p class="portrait-label">Based in Amman, Jordan</p>
+              <p class="portrait-title">Business Operations Associate at NAMAA, an Atoms company</p>
+              <p>AI Champion and AI specialist for the Real Estate department.</p>
             </div>
           </div>
         </aside>
       </div>
     </header>
 
-    <main>
-      <section class="stats-band" aria-label="Portfolio highlights">
+    <main id="main">
+      <section class="stats-band" aria-label="Highlights">
         <article>
-          <span class="stat-value">6+</span>
-          <span class="stat-label">Analytics and AI projects</span>
+          <span class="stat-value">~2 yrs</span>
+          <span class="stat-label">Data work in SaaS analytics and real estate operations</span>
         </article>
         <article>
-          <span class="stat-value">3</span>
-          <span class="stat-label">Banking and startup environments</span>
+          <span class="stat-value">Same day</span>
+          <span class="stat-label">Facility close-outs, down from over 4 business days</span>
         </article>
         <article>
-          <span class="stat-value">1</span>
-          <span class="stat-label">Goal: turn insight into action</span>
+          <span class="stat-value">First app</span>
+          <span class="stat-label">NAMAA’s first internal app: I led design, build and rollout</span>
         </article>
       </section>
 
-      <section class="section" id="projects">
+      <section class="section" id="projects" aria-labelledby="projects-title">
         <div class="section-heading">
-          <p class="eyebrow">Selected Work</p>
-          <h2>Projects that combine technical depth with business thinking.</h2>
+          <p class="eyebrow">Selected work</p>
+          <h2 id="projects-title">Work at NAMAA</h2>
+          <p>Internal tools for real estate and construction teams across MENA, described without internal data or screenshots.</p>
         </div>
 
         <div class="projects-grid">
           <article class="project-card project-card-featured">
-            <div class="card-tag">Featured</div>
-            <h3>Bith.AI Executive Analytics System</h3>
-            <p>
-              Unified data from multiple APIs into one executive reporting layer
-              and built dashboards for recurring business reviews.
-            </p>
-            <ul class="project-points">
-              <li>Tracked MRR, LTV, CAC, churn, retention, MAU, WAU, and DAU.</li>
-              <li>Created a single view of company performance for faster decisions.</li>
-              <li>Turned weekly reporting into a more strategic insight workflow.</li>
-            </ul>
+            <p class="card-tag">Reporting automation</p>
+            <h3>Close-out reporting</h3>
+            <dl class="showcase">
+              <div><dt>Problem</dt><dd>Closing out a facility meant comparing approved deal economics with delivered results and Finance actuals, and took over 4 business days.</dd></div>
+              <div><dt>What I did</dt><dd>Built generated reports that reconcile NOI, yield on cost, IRR, DCF and M2M, an email sign-off workflow that tracks approvals, and an LLM reviewer that flags issues.</dd></div>
+              <div><dt>Tools</dt><dd>Google Apps Script (AI-assisted), Google Sheets, LLM integration</dd></div>
+              <div><dt>Result</dt><dd>Close-outs went from over 4 business days to the same day.</dd></div>
+            </dl>
           </article>
 
           <article class="project-card">
-            <div class="card-tag">Machine Learning</div>
-            <h3>Credit Card Fraud Detection</h3>
-            <p>
-              Built a fraud detection pipeline using traditional ML models and GAN-based
-              synthetic sampling to address class imbalance.
-            </p>
-            <ul class="project-points">
-              <li>Compared Logistic Regression, Random Forest, and XGBoost.</li>
-              <li>Optimized precision-recall tradeoffs for real financial risk use cases.</li>
-              <li>Improved minority-class detection while reducing false positives.</li>
-            </ul>
+            <p class="card-tag">Internal product</p>
+            <h3>Construction management web app</h3>
+            <dl class="showcase">
+              <div><dt>Problem</dt><dd>Construction cost and schedule were tracked in a separate spreadsheet per project.</dd></div>
+              <div><dt>What I did</dt><dd>Gathered dashboard and report requirements, led the design, AI-assisted build and rollout, migrated budgets, purchase orders, variation orders and invoices, added AI assistants, and trained users.</dd></div>
+              <div><dt>Tools</dt><dd>Cloudflare Workers, D1 and R2, BigQuery, Salesforce data, LLM integration</dd></div>
+              <div><dt>Result</dt><dd>The company’s first internal app. Migrated totals reconciled exactly before go-live.</dd></div>
+            </dl>
           </article>
 
           <article class="project-card">
-            <div class="card-tag">Strategy</div>
-            <h3>Startup Analytics with Talal Barazi</h3>
-            <p>
-              Analyzed startup data, growth patterns, and business-model signals to
-              support strategic planning and investment-oriented thinking.
-            </p>
-            <ul class="project-points">
-              <li>Evaluated performance indicators across startup scenarios.</li>
-              <li>Connected data interpretation with real market questions.</li>
-              <li>Focused on insight quality, not just reporting output.</li>
-            </ul>
+            <p class="card-tag">Data pipeline</p>
+            <h3>Pipeline monitoring and alerts</h3>
+            <dl class="showcase">
+              <div><dt>Problem</dt><dd>Date changes, missing records and stage mismatches in the property pipeline had to be caught by hand.</dd></div>
+              <div><dt>What I did</dt><dd>Merged planned and current data into one view and turned lifecycle rules and service levels into automated checks.</dd></div>
+              <div><dt>Tools</dt><dd>Salesforce data, BigQuery, Google Sheets, Google Apps Script (AI-assisted)</dd></div>
+              <div><dt>Result</dt><dd>Daily and weekly email alerts, with an hourly refresh that runs only when the source changes.</dd></div>
+            </dl>
           </article>
 
           <article class="project-card">
-            <div class="card-tag">Research</div>
-            <h3>Traditional ML vs GPT Models</h3>
-            <p>
-              Conducted a comparative study on model performance, efficiency,
-              and practical business relevance across classical ML and GPT-based systems.
-            </p>
-            <ul class="project-points">
-              <li>Benchmarked accuracy and efficiency across approaches.</li>
-              <li>Framed results around realistic business use cases.</li>
-              <li>Explored where LLMs add value beyond standard models.</li>
-            </ul>
+            <p class="card-tag">Data quality and AI</p>
+            <h3>Document governance app and LLM agent</h3>
+            <dl class="showcase">
+              <div><dt>Problem</dt><dd>Documents were named and filed inconsistently, and record links could point to the wrong file.</dd></div>
+              <div><dt>What I did</dt><dd>Built a web app that matches files to records, flags duplicates and broken links, and an LLM agent that checks deal documents against the system of record.</dd></div>
+              <div><dt>Tools</dt><dd>Google Apps Script (AI-assisted), Google Drive API, OCR, LLM agents</dd></div>
+              <div><dt>Result</dt><dd>Changes are previewed and approved by a person; 260+ automated checks cover file operations.</dd></div>
+            </dl>
+          </article>
+
+          <article class="project-card">
+            <p class="card-tag">Modeling</p>
+            <h3>Cost modeling against a simple baseline</h3>
+            <dl class="showcase">
+              <div><dt>Problem</dt><dd>Could machine learning estimate construction cost better than a cost per square meter rule?</dd></div>
+              <div><dt>What I did</dt><dd>Tested random forest and gradient boosting against the rule with cross-validation, and screened for cost outliers.</dd></div>
+              <div><dt>Tools</dt><dd>Python, pandas, NumPy, scikit-learn</dd></div>
+              <div><dt>Result</dt><dd>Neither model improved on the rule, so I recommended the simpler method.</dd></div>
+            </dl>
+          </article>
+        </div>
+
+        <h3 class="subsection-title">Portfolio projects</h3>
+        <div class="study-grid">
+          <article class="project-card">
+            <p class="card-tag">Model evaluation</p>
+            <h4>Traditional ML vs GPT</h4>
+            <dl class="showcase">
+              <div><dt>Problem</dt><dd>Which approach suits a business use case: traditional ML or a GPT-based model?</dd></div>
+              <div><dt>What I did</dt><dd>Compared both on business applicability, interpretability and operational efficiency to guide model selection.</dd></div>
+            </dl>
+          </article>
+          <article class="project-card">
+            <p class="card-tag">Sales analysis</p>
+            <h4>Al Wadi Food sales performance</h4>
+            <dl class="showcase">
+              <div><dt>Problem</dt><dd>Understand product and category sales to support pricing and distribution decisions.</dd></div>
+              <div><dt>What I did</dt><dd>Analyzed sales across product lines to find revenue concentration, demand patterns and growth opportunities.</dd></div>
+            </dl>
+          </article>
+          <article class="project-card">
+            <p class="card-tag">Growth analytics</p>
+            <h4>Startup growth study</h4>
+            <dl class="showcase">
+              <div><dt>Problem</dt><dd>How could a startup improve revenue and unit economics?</dd></div>
+              <div><dt>What I did</dt><dd>Assessed acquisition channels, conversion funnels, retention and monetization, and recommended changes.</dd></div>
+            </dl>
           </article>
         </div>
       </section>
 
-      <section class="section split-section" id="experience">
+      <section class="section" id="experience" aria-labelledby="experience-title">
         <div class="section-heading">
           <p class="eyebrow">Experience</p>
-          <h2>Built across startups, banking, and applied analytics.</h2>
+          <h2 id="experience-title">Where I have worked</h2>
         </div>
 
         <div class="timeline">
           <article class="timeline-item">
-            <div class="timeline-year">2025 — Present</div>
+            <p class="timeline-year">Jun 2026 – Present</p>
+            <div class="timeline-content">
+              <h3>NAMAA, an Atoms company</h3>
+              <p class="timeline-role">Business Operations Associate (Strategy and Planning, AI Specialist)</p>
+              <ul class="project-points">
+                <li>AI Champion and AI specialist for the Real Estate department.</li>
+                <li>Strategy and planning for real estate acquisition and construction across MENA.</li>
+                <li>Built executive KPI dashboards and prepared leadership presentation materials.</li>
+                <li>Explained cost variances and root causes with Finance, Acquisitions and Construction.</li>
+                <li>Replaced hand counting of monthly pipeline KPIs with Google Sheets formulas (QUERY, XLOOKUP, LAMBDA).</li>
+                <li>Build AI agents with Claude and Zapier for data quality and validation.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <p class="timeline-year">Mar 2025 – Sep 2026</p>
             <div class="timeline-content">
               <h3>Bith.AI</h3>
-              <p class="timeline-role">Data Analyst & AI</p>
-              <p>
-                Built integrated executive dashboards, tracked growth KPIs, and supported
-                strategic decisions with weekly analysis.
-              </p>
+              <p class="timeline-role">Data Analyst and AI</p>
+              <ul class="project-points">
+                <li>Built an internal dashboard within three months that changed how the company viewed user behavior and revenue data.</li>
+                <li>Built executive dashboards in Power BI and Streamlit tracking MRR, ARR, LTV, CAC, churn, retention, conversion and MAU/WAU/DAU.</li>
+                <li>Ran cohort and AAARRR funnel analysis in SQL and Python, with Google Analytics and Mixpanel.</li>
+                <li>Standardized KPI definitions and set priorities with product, marketing and leadership.</li>
+              </ul>
             </div>
           </article>
 
           <article class="timeline-item">
-            <div class="timeline-year">2024</div>
+            <p class="timeline-year">Dec 2024 – Mar 2025</p>
             <div class="timeline-content">
-              <h3>Reflect, Arab Bank</h3>
-              <p class="timeline-role">Performance Marketing & Data Analyst Intern</p>
-              <p>
-                Analyzed campaign performance and user behavior to improve conversion
-                and sharpen data-backed marketing decisions.
-              </p>
+              <h3>Bith.AI</h3>
+              <p class="timeline-role">Data Analyst Intern</p>
+              <ul class="project-points">
+                <li>Traced user behavior through the subscription lifecycle with SQL and Python.</li>
+                <li>Ran funnel and conversion analysis and presented drop-off points and growth opportunities.</li>
+              </ul>
             </div>
           </article>
 
           <article class="timeline-item">
-            <div class="timeline-year">2024</div>
+            <p class="timeline-year">Sep – Oct 2024</p>
             <div class="timeline-content">
               <h3>Arab Bank</h3>
               <p class="timeline-role">Data Science Intern</p>
-              <p>
-                Worked on predictive analytics and reporting optimization using SQL and Power BI.
-              </p>
+              <ul class="project-points">
+                <li>Built automated Power BI dashboards for financial and operational KPIs.</li>
+                <li>Analyzed banking datasets in SQL and Python for risk and performance reporting.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <p class="timeline-year">Jul – Sep 2024</p>
+            <div class="timeline-content">
+              <h3>Reflect, Arab Bank</h3>
+              <p class="timeline-role">Performance Marketing and Data Analysis Intern</p>
+              <ul class="project-points">
+                <li>Measured conversion rates, CAC and campaign ROI with SQL and dashboards, and flagged targeting improvements.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <p class="timeline-year">2019 – 2023</p>
+            <div class="timeline-content">
+              <h3>Earlier roles</h3>
+              <ul class="project-points">
+                <li>Customer Relationship Management Intern, Dynamics Innovations Software (Jul – Sep 2023).</li>
+                <li>Founder, Rasmeh.JO online clothing brand (Jan 2020 – Apr 2022).</li>
+                <li>Team Member, Zain Fiber Network Connection Contractors (2019 – 2021).</li>
+              </ul>
             </div>
           </article>
         </div>
       </section>
 
-      <section class="section capabilities-section" id="capabilities">
+      <section class="section" id="capabilities" aria-labelledby="skills-title">
         <div class="section-heading">
-          <p class="eyebrow">Capabilities</p>
-          <h2>The stack I use to move from raw data to business clarity.</h2>
+          <p class="eyebrow">Skills</p>
+          <h2 id="skills-title">What I work with</h2>
         </div>
 
         <div class="capabilities-grid">
           <article class="capability-card">
-            <h3>Analytics</h3>
-            <p>Product analytics, cohort analysis, KPI tracking, funnel analysis, retention, churn.</p>
+            <h3>Programming and querying</h3>
+            <p>SQL (BigQuery, MySQL, Cloudflare D1), DAX, Python (pandas, NumPy, scikit-learn), Google Apps Script (AI-assisted)</p>
           </article>
           <article class="capability-card">
-            <h3>Tools</h3>
-            <p>SQL, Python, Power BI, dashboarding, reporting pipelines, API integration.</p>
+            <h3>BI and reporting</h3>
+            <p>Power BI, Streamlit, Excel, Google Sheets (QUERY, XLOOKUP, LAMBDA), Google Analytics, Mixpanel, executive reporting</p>
           </article>
           <article class="capability-card">
-            <h3>Machine Learning</h3>
-            <p>Classification, evaluation, threshold tuning, feature engineering, model comparison.</p>
+            <h3>Analysis</h3>
+            <p>KPI definition, cohort, funnel (AAARRR), retention, churn, trend and variance analysis, statistical testing, financial reconciliation, outlier detection, cross-validation, random forest, gradient boosting</p>
           </article>
           <article class="capability-card">
-            <h3>Communication</h3>
-            <p>Turning analysis into insights leaders can understand, trust, and act on.</p>
+            <h3>Data</h3>
+            <p>ETL pipelines, data cleaning and validation, data governance, Salesforce data, change detection, automated testing</p>
+          </article>
+          <article class="capability-card">
+            <h3>AI and automation</h3>
+            <p>AI agents with Claude and Zapier, LLM agents with human approval, LLM integration, prompt writing, OCR, MCP connectors, Slack webhooks</p>
+          </article>
+          <article class="capability-card">
+            <h3>Platforms and tools</h3>
+            <p>Google Drive API, Cloudflare Workers, D1 and R2, role-based access, Git, GitHub</p>
+          </article>
+          <article class="capability-card capability-card-wide">
+            <h3>Domains</h3>
+            <p>SaaS metrics (MRR, ARR, LTV, CAC), real estate deal economics (NOI, yield, IRR, DCF), construction cost and schedule, banking, marketing analytics</p>
           </article>
         </div>
       </section>
 
-      <section class="section proof-section">
+      <section class="section" id="about" aria-labelledby="about-title">
         <div class="section-heading">
-          <p class="eyebrow">What I Bring</p>
-          <h2>I care about clean analysis, but I care even more about useful analysis.</h2>
+          <p class="eyebrow">About</p>
+          <h2 id="about-title">Clear numbers that help teams decide</h2>
+          <p>I turn business data into dashboards and tools that teams use to make decisions, and I build the automation and AI pieces the analysis needs. I have done this in SaaS product and revenue analytics, banking, fintech and real estate operations in the Middle East, including Saudi Arabia, the UAE and Qatar.</p>
         </div>
 
-        <div class="proof-grid">
-          <article class="proof-card proof-card-quote">
-            <p class="proof-quote">
-              “The best dashboards do more than report numbers. They help teams decide what to do next.”
-            </p>
+        <div class="about-grid">
+          <article class="proof-card">
+            <h3>Education</h3>
+            <p><strong>BSc Data Science</strong><br>University of Jordan, 2022 – 2026</p>
           </article>
           <article class="proof-card">
-            <h3>What makes my work different</h3>
-            <p>
-              I combine technical analysis with business framing, so projects are not just accurate,
-              they are understandable and actionable.
-            </p>
+            <h3>Certifications</h3>
+            <ul class="plain-list">
+              <li>Data Analytics Essentials, IBM (2024)</li>
+              <li>Data Visualization and Dashboard Essentials, IBM (2024)</li>
+              <li>Excel Essentials for Data Analytics, IBM (2024)</li>
+              <li>Introduction to Python, DataCamp (2023)</li>
+              <li>Introduction to Statistics, DataCamp (2023)</li>
+            </ul>
           </article>
           <article class="proof-card">
-            <h3>What I enjoy building</h3>
-            <p>
-              Executive dashboards, product analytics systems, business KPI layers,
-              and machine learning projects grounded in real use cases.
-            </p>
+            <h3>Languages and community</h3>
+            <ul class="plain-list">
+              <li>Arabic (native), English (fluent)</li>
+              <li>Leader, Khaled Bin Alwaleed Scouts Group (since Jun 2023)</li>
+              <li>Organizer and volunteer, Jordanian Graduates Conference (2024)</li>
+            </ul>
           </article>
         </div>
       </section>
@@ -274,43 +374,40 @@
 
     <footer class="footer" id="contact">
       <div>
-        <p class="eyebrow">Let’s Connect</p>
-        <h2>If you need someone who can analyze, explain, and build, let’s talk.</h2>
+        <p class="eyebrow">Contact</p>
+        <h2>Working on a similar data problem? Send me a message.</h2>
       </div>
-      <div class="footer-links">
-        <a href="mailto:mohmdnedal003@gmail.com">mohmdnedal003@gmail.com</a>
-        <a href="https://www.linkedin.com/in/mohammed-said812/" target="_blank" rel="noreferrer">LinkedIn</a>
-        <a href="https://github.com/MohmdNedal" target="_blank" rel="noreferrer">GitHub</a>
-      </div>
+      <ul class="footer-links">
+        <li><a href="mailto:mohmdnedal003@gmail.com">mohmdnedal003@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/mohammed-said812/" target="_blank" rel="noopener noreferrer">linkedin.com/in/mohammed-said812</a></li>
+        <li><a href="https://github.com/MohmdNedal" target="_blank" rel="noopener noreferrer">github.com/MohmdNedal</a></li>
+        <li data-cv-link hidden><a href="assets/Mohammad-Saeed-CV.pdf" download>Download CV (PDF)</a></li>
+      </ul>
     </footer>
   </div>
   <script>
     const root = document.documentElement;
-    const themeToggle = document.getElementById("theme-toggle");
-    const themeLabel = document.querySelector(".theme-toggle-label");
-    const themeIcon = document.querySelector(".theme-toggle-icon");
-    const themeKey = "mohammad-portfolio-theme";
+    const toggle = document.getElementById("theme-toggle");
+    const label = toggle.querySelector(".theme-toggle-label");
+    const icon = toggle.querySelector(".theme-toggle-icon");
+    const meta = document.querySelector('meta[name="theme-color"]');
 
     const applyTheme = (theme) => {
       const isLight = theme === "light";
       root.setAttribute("data-theme", isLight ? "light" : "dark");
-      if (!themeToggle) return;
-      themeToggle.setAttribute("aria-pressed", String(isLight));
-      themeToggle.setAttribute("aria-label", isLight ? "Switch to dark mode" : "Switch to light mode");
-      if (themeLabel) themeLabel.textContent = isLight ? "Dark Mode" : "Light Mode";
-      if (themeIcon) themeIcon.textContent = isLight ? "☾" : "☼";
+      toggle.setAttribute("aria-label", isLight ? "Switch to dark mode" : "Switch to light mode");
+      label.textContent = isLight ? "Dark" : "Light";
+      icon.textContent = isLight ? "☾" : "☼";
+      meta.setAttribute("content", isLight ? "#e8f2f7" : "#0a171c");
     };
 
-    const storedTheme = localStorage.getItem(themeKey);
-    applyTheme(storedTheme || "dark");
+    applyTheme(root.getAttribute("data-theme"));
 
-    if (themeToggle) {
-      themeToggle.addEventListener("click", () => {
-        const nextTheme = root.getAttribute("data-theme") === "light" ? "dark" : "light";
-        localStorage.setItem(themeKey, nextTheme);
-        applyTheme(nextTheme);
-      });
-    }
+    toggle.addEventListener("click", () => {
+      const next = root.getAttribute("data-theme") === "light" ? "dark" : "light";
+      applyTheme(next);
+      try { localStorage.setItem("mohammad-portfolio-theme", next); } catch (e) {}
+    });
   </script>
 </body>
 </html>
